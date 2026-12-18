@@ -15,6 +15,7 @@ function TemplateFive({
   strengths = [],
   hobbies = [],
   certificates = [],
+  declaration = "I hereby declare that all the information furnished above is true to the best of my knowledge and belief.",
 }) {
   return (
     <div style={page}>
@@ -90,8 +91,7 @@ function TemplateFive({
         {/* Declaration */}
         <Section title="Declaration">
           <p>
-            I hereby declare that the information furnished above is true to the
-            best of my knowledge.
+            {declaration}
           </p>
           <p style={{ textAlign: "right", marginTop: "30px" }}>
             <strong>{name}</strong>

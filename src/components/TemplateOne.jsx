@@ -13,6 +13,7 @@ function TemplateOne({
   strengths = [],
   hobbies = [],
   certificates = [],
+  declaration = "I hereby declare that all the information furnished above is true to the best of my knowledge and belief.",
 }) {
   return (
     <div style={container}>
@@ -88,8 +89,7 @@ function TemplateOne({
       {/* Declaration */}
       <Section title="Declaration">
         <p>
-          I hereby declare that the above information is true and correct to the
-          best of my knowledge.
+          {declaration}
         </p>
         <p style={{ textAlign: "right", marginTop: "30px" }}>
           <strong>{name}</strong>
